@@ -35,7 +35,7 @@ Captured from the running `lancer` world on Foundry v13.351 with LANCER 3.1.3. A
 | **Foundry VTT** | **13.351** | **Platform** |
 | **LANCER system** | **3.1.3** | **System** |
 
-The intended profile and notes below are recommendations; this snapshot is the observed world state.
+The decisions below describe the intended trial profile; the snapshot above records the observed world state.
 
 ## Module decisions
 
@@ -48,9 +48,11 @@ The intended profile and notes below are recommendations; this snapshot is the o
 | Quick Insert - Search Widget | Include | Version 3.8.0 supports Foundry 13.341+ and was verified for 14.369. |
 | Wall Height | Exclude | Not part of either trial profile. |
 | Lancer Automations | Exclude from first pass | Complex setup may add house rules or third-party content. Reconsider only if automation becomes a specific trial question. |
-| Bar Brawl, Lancer Weapon FX, Token Action HUD, Carousel, Token Tooltip Alt, Lancer QoL, Ownership Viewer | Not selected | These remain optional candidates, not part of the agreed baseline. Add only if a concrete need justifies expanding the setup. Carousel would be an alternative tracker, not an additional tracker. |
+| Token Tooltip Alt | Exclude | Decided not to use it in the trial. |
+| Lancer QoL | Include | Decided to enable it for the trial. |
+| Bar Brawl, Lancer Weapon FX, Token Action HUD, Carousel, Ownership Viewer | Not selected | Optional candidates, not part of the agreed baseline. Add only if a concrete need justifies expanding the setup. Carousel would be an alternative tracker, not an additional tracker. |
 
-The requested first-pass baseline is the LANCER system plus Dice Tray, Force Client Settings, and Quick Insert. The Foundry v13 recommendations guide is preference-driven and describes overlapping UI, automation, and effects modules; do not copy its full profile.
+The requested first-pass setup is the LANCER system plus Dice Tray, Force Client Settings, Quick Insert, and Lancer QoL. The Foundry v13 recommendations guide is preference-driven and describes overlapping UI, automation, and effects modules; do not copy its full profile.
 
 ## Before play
 
@@ -59,6 +61,12 @@ The requested first-pass baseline is the LANCER system plus Dice Tray, Force Cli
 - Load only core data needed by the selected pilots. Keep non-core LCPs out of the first pass.
 - Give each player ownership of their live actor. Check the pilot, mech, permissions, and a representative weapon or system from a player account.
 - Record any additional module decision here before adding it. Test one change at a time.
+
+## Possible campaign tools
+
+- [Lancer map-creation tool](https://interpoint-station.itch.io/lancer-map-creation-tool)
+- [Map collection](https://docs.google.com/spreadsheets/d/1HEcgdjk2klCRLdrJU4wdXFnuscDnXuH43J9OcTKkKE8/edit?gid=1662249392#gid=1662249392)
+- [Retrograde](https://www.retrogrademinis.com/): consider level 2 miniatures.
 
 ## Research references
 
