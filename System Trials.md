@@ -7,7 +7,7 @@ The group will compare Lancer and Draw Steel across two sessions: **Session Zero
 - **Group:** GM plus four players.
 - **Goal:** Evaluate the whole experience: genre, rules, character creation, preparation, and play. Fantasy is more familiar to the group, so give Lancer a deliberate, comparable test.
 - **Player tools:** Use COMP/CON for Lancer and Forge Steel for Draw Steel character planning. Foundry is the live copy during play.
-- **Content:** No paid content is planned. The GM has PDFs for reference; do not copy sourcebook text into these notes.
+- **Rules content:** The group owns both core books, and using core-book material is fine. No additional paid content is planned for the trials. The GM has PDFs for reference; do not copy sourcebook text into these notes.
 
 Foundry setup and module decisions: [Lancer Foundry](Lancer%20Foundry.md) and [Draw Steel Foundry](Draw%20Steel%20Foundry.md). Record what happened in the [Lancer session log](Session%20Logs/Session%20Zero%20Part%201%20-%20Lancer.md) and [Draw Steel session log](Session%20Logs/Session%20Zero%20Part%202%20-%20Draw%20Steel.md).
 
@@ -50,6 +50,13 @@ Each person can privately note a few words or a 1–5 rating, then give evidence
 - What did this session leave uncertain or worth testing further?
 
 Separate genre preference from observations about play and VTT support. Do not treat greater familiarity with fantasy or science fiction as evidence about rules quality.
+
+## If Lancer is chosen
+
+These are possible later adventures, not part of the planned Lancer trial fight:
+
+- [Pierce the Heavens](https://valkyrion.itch.io/pierce-the-heavens): A paid, 8–12 hour mission for 3–5 LL0 characters, built around a miners' revolt. It starts with pilots acquiring their mechs during play. It uses NPCs and sitreps from the Lancer Core Book; the author says the Field Guide to the Karrakin Trade Baronies is not required.
+- [Cold Storage: A Starter Lancer Mission](https://knightish579.itch.io/cold-storage-a-starter-lancer-mission): A name-your-price, single-night mission for 3–5 players, with six pregenerated characters, three VTT-ready maps, and rules reminders. The author notes the encounters have had little playtesting.
 
 ## Records and decision
 
