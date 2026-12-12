@@ -4,10 +4,38 @@ Foundry configuration and module decisions for the Lancer trial. Record play obs
 
 ## Trial target
 
-- **Server:** Foundry v13, Foundry 2. Exact build still needs confirmation.
-- **Game system:** LANCER 3.1.3 is the researched target. Confirm the installed version and that data for the selected pilots is loaded before play.
-- **World:** Use a clearly named trial world, separate from campaign worlds.
-- **Current status:** Foundry 2 has not yet been accessed. No Lancer module installation or activation is confirmed.
+- **Observed platform:** Foundry v13.351; the export does not identify the Foundry instance.
+- **Game system:** LANCER 3.1.3.
+- **World ID:** `lancer`.
+- **Verified loadout:** See the snapshot below. This records the actual enabled state, which may differ from the intended profile.
+
+## Verified world loadout
+
+Captured from the running `lancer` world on Foundry v13.351 with LANCER 3.1.3. All listed modules were active.
+
+| Module | Version | State |
+| --- | --- | --- |
+| CodeMirror (`_CodeMirror`) | 5.58.3-fvtt5 | Active |
+| Bar Brawl (`barbrawl`) | 1.9.0 | Active |
+| The Best Token Generator (`best-token-generator`) | 1.3.1 | Active |
+| Carousel Combat Tracker (`combat-tracker-dock`) | 4.1.8 | Active |
+| Dice Tray (`dice-calculator`) | 3.5.5 | Active |
+| Dice So Nice! (`dice-so-nice`) | 5.3.4 | Active |
+| Force Client Settings (`force-client-settings`) | 2.6.0 | Active |
+| JB2A - Jules and Ben's Animated Assets - Free Content (`JB2A_DnD5e`) | 0.9.5 | Active |
+| Lancer Weapon FX (`lancer-weapon-fx`) | 2.3.1 | Active |
+| libWrapper (`lib-wrapper`) | 1.13.5.1 | Active |
+| Quick Insert - Search Widget (`quick-insert`) | 3.8.0 | Active |
+| Sequencer (`sequencer`) | 4.3.2 | Active |
+| socketlib (`socketlib`) | v1.1.4 | Active |
+| Token Action HUD Core (`token-action-hud-core`) | 2.1.2 | Active |
+| Token Action HUD LANCER (`token-action-hud-lancer`) | 1.3.0 | Active |
+| Token Tooltip Alt (`token-tooltip-alt`) | 3.4.0 | Active |
+| Zoom/Pan Options (`zoom-pan-options`) | 2.1.2 | Active |
+| **Foundry VTT** | **13.351** | **Platform** |
+| **LANCER system** | **3.1.3** | **System** |
+
+The intended profile and notes below are recommendations; this snapshot is the observed world state.
 
 ## Module decisions
 

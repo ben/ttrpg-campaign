@@ -6,8 +6,40 @@ Foundry configuration and module decisions for the Draw Steel trial. Record play
 
 - **Server:** Foundry v14 Build 371.
 - **Game system:** Draw Steel 1.2.4.
-- **World:** `Draw Steel!`.
-- **Last recorded status:** Selected packages were installed. Module Management selections were made, but saving and the resulting enabled state were not confirmed. Verify in the world before play.
+- **World ID:** `draw-steel`.
+- **Verified loadout:** See the snapshot below. This records the actual enabled state, which may differ from the intended profile.
+
+## Verified world loadout
+
+Captured from the running `draw-steel` world on Foundry v14.371 with Draw Steel 1.2.4.
+
+| Module | Version | State |
+| --- | --- | --- |
+| The Best Token Generator (`best-token-generator`) | 1.3.1 | Active |
+| Color Picker (`color-picker`) | 1.8 | Active |
+| Dice Tray (`dice-calculator`) | 4.0.7 | Active |
+| Dice So Nice! (`dice-so-nice`) | 6.4.6 | Active |
+| Draw Steel - Ability HUD (`draw-steel-ability-hud`) | 1.0.12 | Active |
+| Draw Steel: Battle Log (`draw-steel-battle-log`) | 2.1.2 | Active |
+| Draw Steel: Combat Tools (`draw-steel-combat-tools`) | 2.2.7.1 | Active |
+| Draw Steel - Combat Tracker (`draw-steel-combat-tracker`) | 1.0.9 | Active |
+| Draw Steel: CTLib (`draw-steel-ctlib`) | 2.1.4 | Active |
+| Draw Steel - Encounter Builder (`draw-steel-encounter-builder`) | 1.0.2 | Active |
+| Draw Steel Plus (`draw-steel-plus`) | 2.4.0 | Inactive |
+| Draw Steel - Resources UI (`draw-steel-resources-ui`) | 1.0.8 | Active |
+| Draw Steel Rolls (`draw-steel-rolls`) | 1.5.5 | Inactive |
+| Draw Steel: Token Override (`ds-token-override`) | 0.3.1 | Active |
+| Force Client Settings (`force-client-settings`) | 2.6.0 | Active |
+| Forge to Steel Importer (`forge-to-steel-importer`) | 0.1.0 | Active |
+| libWrapper (`lib-wrapper`) | 1.13.5.1 | Active |
+| Moulinette Media Search (`moulinette`) | 14.1.0 | Active |
+| Quick Insert - Search Widget (`quick-insert`) | 3.8.0 | Active |
+| socketlib (`socketlib`) | v1.1.4 | Active |
+| Zoom/Pan Options (`zoom-pan-options`) | 2.2.1 | Active |
+| **Foundry VTT** | **14.371** | **Platform** |
+| **Draw Steel system** | **1.2.4** | **System** |
+
+The intended profile and notes below are recommendations; this snapshot is the observed world state.
 
 ## Module decisions
 
