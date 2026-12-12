@@ -1,6 +1,6 @@
 # Draw Steel Foundry
 
-Foundry configuration and module decisions for the Draw Steel trial. Record play observations in [System Trials](System%20Trials.md), not here.
+Foundry configuration and module decisions for the Draw Steel trial. Record play observations in the [Draw Steel session log](Session%20Logs/Session%20Zero%20Part%202%20-%20Draw%20Steel.md); use [System Trials](System%20Trials.md) for the comparison and decision.
 
 ## Trial target
 

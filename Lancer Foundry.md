@@ -1,6 +1,6 @@
 # Lancer Foundry
 
-Foundry configuration and module decisions for the Lancer trial. Record play observations in [System Trials](System%20Trials.md), not here.
+Foundry configuration and module decisions for the Lancer trial. Record play observations in the [Lancer session log](Session%20Logs/Session%20Zero%20Part%201%20-%20Lancer.md); use [System Trials](System%20Trials.md) for the comparison and decision.
 
 ## Trial target
 
