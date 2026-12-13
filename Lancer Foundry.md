@@ -64,6 +64,7 @@ The requested first-pass setup is the LANCER system plus Dice Tray, Force Client
 
 ## Possible campaign tools
 
+- [Lancer maps and tokens](https://drive.google.com/drive/folders/1zw2UoA3dA_bFH2AbK0c1rhtd7VLLnQFs): user-shared asset folder; contents not reviewed here.
 - [Lancer map-creation tool](https://interpoint-station.itch.io/lancer-map-creation-tool)
 - [Map collection](https://docs.google.com/spreadsheets/d/1HEcgdjk2klCRLdrJU4wdXFnuscDnXuH43J9OcTKkKE8/edit?gid=1662249392#gid=1662249392)
 - [Retrograde](https://www.retrogrademinis.com/): consider level 2 miniatures.
