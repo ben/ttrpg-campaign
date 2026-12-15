@@ -19,7 +19,7 @@ Keep GM-only material separate from player-facing material. Do not expose hidden
 
 ## Agent workflow
 
-Use the relevant skill in `.opencode/skills/` for detailed procedures. The post-session skill is the first workflow. Read only the current inputs and older notes relevant to the task; do not load the whole vault by default. Keep instructions concise and usable by a low-cost coding agent. Process review is opt-in: notice recurring friction, but do not change durable instructions or impose a new process without the GM choosing to discuss it.
+Use the relevant skill in `.opencode/skills/` for detailed procedures, including `session-prep` for scheduling and `post-session` for after-play review. Read only the current inputs and older notes relevant to the task; do not load the whole vault by default. Keep instructions concise and usable by a low-cost coding agent. Process review is opt-in: notice recurring friction, but do not change durable instructions or impose a new process without the GM choosing to discuss it.
 
 ## Git
 

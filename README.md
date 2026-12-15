@@ -6,6 +6,8 @@ A file-first workspace for a new TTRPG campaign, designed for Obsidian and a low
 
 Open this directory as an Obsidian vault. For post-session cleanup, use the OpenCode skill at `.opencode/skills/post-session/SKILL.md`. It reviews relevant notes, asks about uncertainty, proposes changes for approval, then updates and saves the approved batch.
 
+For session scheduling, use `.opencode/skills/session-prep/SKILL.md`. It guides the party date check and sets copy-ready reminders after the date is confirmed.
+
 ## Campaign records
 
 | Record | Use |
@@ -15,7 +17,7 @@ Open this directory as an Obsidian vault. For post-session cleanup, use the Open
 | Session Logs | Records of what happened during play. Add these when sessions begin. |
 | Exact-term notes | Authoritative wording for agreements or other details where exact terms matter. Add when needed. |
 
-The structure stays small until play shows what else is useful. Prep notes, system-specific mechanics, message automation, and Foundry integration are not required.
+The structure stays small until play shows what else is useful. Session scheduling has a lightweight workflow; other prep notes, system-specific mechanics, message automation, and Foundry integration are not required.
 
 ## Working principles
 
