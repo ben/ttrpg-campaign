@@ -52,10 +52,14 @@ Captured from the GM's browser at `2026-12-15T01:33:23Z`. World settings apply a
 | --- | --- | --- | --- |
 | World | Dice So Nice: Animate roll tables | `true` | `false` |
 | World | Dice So Nice: Immediately display chat messages | `true` | `false` |
+| World | Dice So Nice: Hide 3D dice on secret rolls | `true` | `true` |
 | World | Dice So Nice: Show ghost dice | `"0"` | `false` |
+| User | Lancer Ruler Integration: Standard color | `#1e88e5` | `#1e88e5` |
+| User | Lancer Ruler Integration: Boost color | `#ffc107` | `#ffc107` |
+| User | Lancer Ruler Integration: Over-boost color | `#d81b60` | `#d81b60` |
 | Client | Zoom/Pan Options: Pan/zoom mode | `Touchpad` | `Mouse` |
 
-The `showGhostDice` value was exported as a string although its default is boolean; confirm its meaning before treating it as a deliberate override. The capture script also redacted `hide3dDiceOnSecretRolls` because its name contains “secret,” and serialized the Lancer Ruler Integration color settings as `{}`. Those values were not captured reliably.
+The follow-up capture supplied the 3D secret-roll and ruler-color values. The `showGhostDice` value remains ambiguous because it was exported as a string although its default is boolean; confirm its meaning before treating it as a deliberate override.
 
 ## Setup notes
 
