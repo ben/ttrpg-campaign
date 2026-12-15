@@ -44,6 +44,19 @@ Final module configuration supplied for the running `lancer` world on Foundry v1
 
 The original minimal trial baseline was the LANCER system, Dice Tray, Force Client Settings, Quick Insert, and LANCER QoL. The final loadout also includes additional active modules; use this full configuration as the VTT setup being evaluated.
 
+## Settings snapshot
+
+Captured from the GM's browser at `2026-12-15T01:33:23Z`. World settings apply across the world; user and client settings reflect only that browser and account. The export included registered settings shown in the settings UI.
+
+| Scope | Setting | Captured value | Default |
+| --- | --- | --- | --- |
+| World | Dice So Nice: Animate roll tables | `true` | `false` |
+| World | Dice So Nice: Immediately display chat messages | `true` | `false` |
+| World | Dice So Nice: Show ghost dice | `"0"` | `false` |
+| Client | Zoom/Pan Options: Pan/zoom mode | `Touchpad` | `Mouse` |
+
+The `showGhostDice` value was exported as a string although its default is boolean; confirm its meaning before treating it as a deliberate override. The capture script also redacted `hide3dDiceOnSecretRolls` because its name contains “secret,” and serialized the Lancer Ruler Integration color settings as `{}`. Those values were not captured reliably.
+
 ## Setup notes
 
 - LANCER Automations and Wall Height remain outside the first pass. Add them only if a specific trial question calls for them.
