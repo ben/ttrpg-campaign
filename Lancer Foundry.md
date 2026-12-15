@@ -4,25 +4,31 @@ Foundry configuration and module decisions for the Lancer trial. Record play obs
 
 ## Trial target
 
-- **Observed platform:** Foundry v13.351; the export does not identify the Foundry instance.
+- **Platform:** Foundry v13.351; the export does not identify the Foundry instance.
 - **Game system:** LANCER 3.1.3.
 - **World ID:** `lancer`.
-- **Verified loadout:** See the snapshot below. This records the actual enabled state, which may differ from the intended profile.
+- **Final loadout:** GM-supplied configuration below. The active state reflects the final setup, not just the original minimal profile.
 
-## Verified world loadout
+## Final world loadout
 
-Captured from the running `lancer` world on Foundry v13.351 with LANCER 3.1.3. All listed modules were active.
+Final module configuration supplied for the running `lancer` world on Foundry v13.351 with LANCER 3.1.3.
 
 | Module | Version | State |
 | --- | --- | --- |
-| CodeMirror (`_CodeMirror`) | 5.58.3-fvtt5 | Active |
+| CodeMirror (`_CodeMirror`) | 5.58.3-fvtt5 | Inactive |
+| Advanced Drawing Tools (`advanced-drawing-tools`) | 14.0.0 | Active |
 | Bar Brawl (`barbrawl`) | 1.9.0 | Active |
-| The Best Token Generator (`best-token-generator`) | 1.3.1 | Active |
-| Carousel Combat Tracker (`combat-tracker-dock`) | 4.1.8 | Active |
+| The Best Token Generator (`best-token-generator`) | 1.3.1 | Inactive |
+| Color Picker (`color-picker`) | 1.3 | Active |
+| Carousel Combat Tracker (`combat-tracker-dock`) | 4.1.8 | Inactive |
+| LANCER QoL (`csm-lancer-qol`) | 3.0.1 | Active |
 | Dice Tray (`dice-calculator`) | 3.5.5 | Active |
 | Dice So Nice! (`dice-so-nice`) | 5.3.4 | Active |
 | Force Client Settings (`force-client-settings`) | 2.6.0 | Active |
 | JB2A - Jules and Ben's Animated Assets - Free Content (`JB2A_DnD5e`) | 0.9.5 | Active |
+| Annoying's Lancer Alternative Sheets (`lancer-alternative-sheets`) | 1.5.7 | Active |
+| Lancer Combat Banner (LaSossis fork) (`lancer-combat-banner`) | 2.0.5 | Active |
+| Lancer Ruler Integration (`lancer-speed-provider`) | 7.3 | Active |
 | Lancer Weapon FX (`lancer-weapon-fx`) | 2.3.1 | Active |
 | libWrapper (`lib-wrapper`) | 1.13.5.1 | Active |
 | Quick Insert - Search Widget (`quick-insert`) | 3.8.0 | Active |
@@ -30,37 +36,26 @@ Captured from the running `lancer` world on Foundry v13.351 with LANCER 3.1.3. A
 | socketlib (`socketlib`) | v1.1.4 | Active |
 | Token Action HUD Core (`token-action-hud-core`) | 2.1.2 | Active |
 | Token Action HUD LANCER (`token-action-hud-lancer`) | 1.3.0 | Active |
-| Token Tooltip Alt (`token-tooltip-alt`) | 3.4.0 | Active |
+| Token Tooltip Alt (`token-tooltip-alt`) | 3.4.0 | Inactive |
+| Token Magic FX (`tokenmagic`) | 0.7.6.3 | Active |
 | Zoom/Pan Options (`zoom-pan-options`) | 2.1.2 | Active |
 | **Foundry VTT** | **13.351** | **Platform** |
 | **LANCER system** | **3.1.3** | **System** |
 
-The decisions below describe the intended trial profile; the snapshot above records the observed world state.
+The original minimal trial baseline was the LANCER system, Dice Tray, Force Client Settings, Quick Insert, and LANCER QoL. The final loadout also includes additional active modules; use this full configuration as the VTT setup being evaluated.
 
-## Module decisions
+## Setup notes
 
-| Package | Trial decision | Notes |
-| --- | --- | --- |
-| LANCER system | Required | Target version 3.1.3; verify on the server. |
-| Dice So Nice | Recheck | A Reddit post reports it was already installed in that author's setup. That does not confirm its status on Foundry 2; use a v13-compatible release if wanted. |
-| Dice Tray | Include | Version 3.5.5 was verified for v13. |
-| Force Client Settings | Include | Version 2.6.0 supports Foundry 10+ and was verified for v13. Force only preferences needed for play. |
-| Quick Insert - Search Widget | Include | Version 3.8.0 supports Foundry 13.341+ and was verified for 14.369. |
-| Wall Height | Exclude | Not part of either trial profile. |
-| Lancer Automations | Exclude from first pass | Complex setup may add house rules or third-party content. Reconsider only if automation becomes a specific trial question. |
-| Token Tooltip Alt | Exclude | Decided not to use it in the trial. |
-| Lancer QoL | Include | Decided to enable it for the trial. |
-| Bar Brawl, Lancer Weapon FX, Token Action HUD, Carousel, Ownership Viewer | Not selected | Optional candidates, not part of the agreed baseline. Add only if a concrete need justifies expanding the setup. Carousel would be an alternative tracker, not an additional tracker. |
-
-The requested first-pass setup is the LANCER system plus Dice Tray, Force Client Settings, Quick Insert, and Lancer QoL. The Foundry v13 recommendations guide is preference-driven and describes overlapping UI, automation, and effects modules; do not copy its full profile.
+- LANCER Automations and Wall Height remain outside the first pass. Add them only if a specific trial question calls for them.
+- The final loadout is broader than the original minimal baseline. Note module-related friction during play so it is not attributed to LANCER or Foundry alone.
+- The Foundry v13 recommendations guide is preference-driven and describes overlapping UI, automation, and effects modules; do not copy its full profile wholesale.
 
 ## Before play
 
-- Confirm the server's exact Foundry build, system version, and package compatibility.
-- Check whether Dice So Nice is already present before installing another copy.
+- Confirm this configuration loads cleanly on the target server and check package compatibility. In particular, verify Advanced Drawing Tools 14.0.0 with Foundry v13.351.
 - Load only core data needed by the selected pilots. Keep non-core LCPs out of the first pass.
 - Give each player ownership of their live actor. Check the pilot, mech, permissions, and a representative weapon or system from a player account.
-- Record any additional module decision here before adding it. Test one change at a time.
+- If the final module configuration changes, update the loadout snapshot. Test any further changes one at a time.
 
 ## Possible campaign tools
 

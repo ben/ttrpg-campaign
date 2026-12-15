@@ -15,10 +15,10 @@ Foundry setup and module decisions: [Lancer Foundry](Lancer%20Foundry.md) and [D
 
 | Session | Preparation | Trial focus | Record |
 | --- | --- | --- |
-| Session Zero, Part 1: Lancer | Build a core-content pilot in COMP/CON and export or share it for Foundry. | Run the planned four-player basic fight below. Test attack setup, damage, heat, status tracking, positioning, and a pilot-focused scene. Some automation flows may remain manual. | [Lancer log](Session%20Logs/Session%20Zero%20Part%201%20-%20Lancer.md) |
+| Session Zero, Part 1: Lancer | Five pregenerated pilots are ready. Demonstrate COMP/CON and a live import into Foundry. | Run the planned four-player basic fight below on the prepared simple map with simple cover. Test attack setup, damage, heat, status tracking, positioning, and a pilot-focused scene. Some automation flows may remain manual. | [Lancer log](Session%20Logs/Session%20Zero%20Part%201%20-%20Lancer.md) |
 | Session Zero, Part 2: Draw Steel | Build a first-level hero in Forge Steel and save the `.ds-hero` export or a PDF. Test the community importer for the chosen class; it only supports classes in the Foundry system compendiums. If import is unsupported or unreliable, prepare a Foundry copy as a fallback. | Test turn flow, conditions, a group of opponents, and a short noncombat scene such as a montage or negotiation. | [Draw Steel log](Session%20Logs/Session%20Zero%20Part%202%20-%20Draw%20Steel.md) |
 
-Do character building and technical setup before each session where practical. Ask players to note character-tool setup time, appealing or confusing choices, and what they needed to look up.
+For the Lancer trial, five pregenerated pilots are ready; demonstrate COMP/CON and live import during play. Ask players to note character-tool setup time, appealing or confusing choices, and what they needed to look up.
 
 ### Lancer fight plan
 
