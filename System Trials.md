@@ -59,6 +59,22 @@ These are possible later adventures, not part of the planned Lancer trial fight:
 - [Pierce the Heavens](https://valkyrion.itch.io/pierce-the-heavens): A paid, 8–12 hour mission for 3–5 LL0 characters, built around a miners' revolt. It starts with pilots acquiring their mechs during play. It uses NPCs and sitreps from the Lancer Core Book; the author says the Field Guide to the Karrakin Trade Baronies is not required.
 - [Cold Storage: A Starter Lancer Mission](https://knightish579.itch.io/cold-storage-a-starter-lancer-mission): A name-your-price, single-night mission for 3–5 players, with six pregenerated characters, three VTT-ready maps, and rules reminders. The author notes the encounters have had little playtesting.
 
+### Media inspiration
+
+Suggested media for Lancer's mech combat, political setting, and stranger technology. The Expanse and Titanfall 2's single-player campaign are already watched; some Culture novels have been read.
+
+**Best next steps:**
+
+1. [Mobile Suit Gundam: The 08th MS Team](https://en.wikipedia.org/wiki/Mobile_Suit_Gundam:_The_08th_MS_Team) for squad-level mech warfare. It was already on the group's recommendation list.
+2. [Mobile Suit Gundam 0080: War in the Pocket](https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_0080:_War_in_the_Pocket) for a short, personal anti-war story.
+3. [Patlabor 2: The Movie](https://en.wikipedia.org/wiki/Patlabor_2:_The_Movie) for military politics and the society around mechs.
+
+**More to explore**
+
+- **Watch:** [Mobile Suit Gundam: Thunderbolt](https://en.wikipedia.org/wiki/Mobile_Suit_Gundam_Thunderbolt) for intense pilot-focused combat; [Ghost in the Shell](https://en.wikipedia.org/wiki/Ghost_in_the_Shell_(1995_film)) and [Serial Experiments Lain](https://en.wikipedia.org/wiki/Serial_Experiments_Lain) for technology and identity; [Annihilation](https://en.wikipedia.org/wiki/Annihilation_(film)) for unsettling, reality-bending phenomena.
+- **Play:** [Armored Core VI](https://en.wikipedia.org/wiki/Armored_Core_VI:_Fires_of_Rubicon) for rival pilots and corporate power; [BattleTech](https://en.wikipedia.org/wiki/BattleTech) for mercenary operations and tactical deployments.
+- **Read:** [A Memory Called Empire](https://en.wikipedia.org/wiki/A_Memory_Called_Empire) for diplomacy, empire, and identity.
+
 ## Records and decision
 
 Use the session logs for concise factual accounts of what happened, concrete observations, feedback, prep and troubleshooting effort, and open questions. Keep intended plans distinct from events and reactions. Treat preferences after Part 1 as provisional; compare both sessions before recording a system choice. If private feedback is included in shared notes, agree on attribution first.
