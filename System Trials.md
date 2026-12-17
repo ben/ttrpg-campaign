@@ -55,6 +55,7 @@ Separate genre preference from observations about play and VTT support. Do not t
 
 These are possible later adventures, not part of the planned Lancer trial fight:
 
+- If Lancer is chosen, consider picking up the [Massif Press Lancer Collection](https://itch.io/s/155582/massif-press-lancer-collection).
 - [Pierce the Heavens](https://valkyrion.itch.io/pierce-the-heavens): A paid, 8–12 hour mission for 3–5 LL0 characters, built around a miners' revolt. It starts with pilots acquiring their mechs during play. It uses NPCs and sitreps from the Lancer Core Book; the author says the Field Guide to the Karrakin Trade Baronies is not required.
 - [Cold Storage: A Starter Lancer Mission](https://knightish579.itch.io/cold-storage-a-starter-lancer-mission): A name-your-price, single-night mission for 3–5 players, with six pregenerated characters, three VTT-ready maps, and rules reminders. The author notes the encounters have had little playtesting.
 
