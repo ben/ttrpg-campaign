@@ -24,7 +24,10 @@ Keep the wording here editable. For each session, replace the placeholders with 
 2. Present the proposed date and time clearly. The date remains tentative until the party's replies settle it.
 3. Use a Unix timestamp for the proposed instant in the schedule-check copy:
 
-   `@party Schedule check! Hit this :+1: if <t:UNIX:F> works for you!`
+   ```md
+   # @Lancers Schedule check!
+   Hit this :robot: if <t:UNIX:F> works for you!
+   ```
 
 4. Set a private, one-off reminder for four days before the proposed session, at 8:00 PM in the proposal timezone, with the copy-ready schedule check. If that point has passed, say so and provide the message to send now instead of creating a past-due reminder.
 5. Wait for the GM to report the party's replies. Do not infer consensus or monitor the channel. If the replies do not establish one exact date, time, and timezone, ask the GM to resolve the ambiguity before scheduling follow-ups.
