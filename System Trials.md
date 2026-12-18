@@ -83,5 +83,6 @@ No trial play observations or system decision have been recorded yet.
 
 ## Research references
 
+- [Lancer Resources](Lancer%20Resources.md) indexes machine-readable game data, Core Rulebook references, and introductory mission examples for AI-assisted prep.
 - [Lancer Foundry system](https://foundryvtt.com/packages/lancer), [setup FAQ](https://github.com/Eranziel/foundryvtt-lancer/wiki/FAQ), [feature notes](https://github.com/Eranziel/foundryvtt-lancer/wiki/Tutorial-and-Features), and [Comp/Con import guide](https://github.com/Eranziel/foundryvtt-lancer/wiki/Importing-Pilots-from-Comp-Con).
 - [Draw Steel Foundry system](https://foundryvtt.com/packages/draw-steel), [Forge Steel](https://forgesteel.net/), [Forge to Steel importer](https://github.com/kenpoh01/forge-to-steel-importer), and [Road to Broadhurst](https://foundryvtt.com/packages/draw-steel-road-to-broadhurst).
