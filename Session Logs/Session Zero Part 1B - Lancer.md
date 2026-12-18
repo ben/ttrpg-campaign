@@ -30,33 +30,9 @@ For a fourth PC, add a basic mobile attacker, such as a Hornet or a second Assau
 
 ### Map layout sketch
 
-Schematic only, not to scale. The labeled spaces indicate deployment areas and objectives; use a hex grid and set exact distances when making the Foundry map.
+The AA battery is in the northwest, the PC evac point in the southeast, and the landing/Holdout zone near the center. The PCs start in the landing zone; deploy the initial OpFor in the northwest Enemy Deployment Zone. I1 and I2 are optional side ingress points for reinforcements. This is a layout sketch, not a measured hex map.
 
-```text
-                                  NORTH
-┌────────────────────────────────────────────────────────┐
-│               PC EVAC / EXTRACTION ZONE                 │
-│                  (activates after lift)                 │
-│                           ↑                              │
-│                    [AA BATTERY]                          │
-│             AR       cover       BA                      │
-│                  AS       ENEMY DEPLOYMENT ZONE          │
-│     I1: INGRESS                              INGRESS: I2 │
-│               cover / approach lane                      │
-│        ┌────────────────────────────────┐                │
-│        │ LANDING ZONE / HOLDOUT ZONE     │                │
-│        │ ALLIED DEPLOYMENT               │                │
-│        │ P1       P2       P3       P4    │                │
-│        └────────────────────────────────┘                │
-│                    SOUTH / DROP SIDE                     │
-└────────────────────────────────────────────────────────┘
-
-P1-P4  PC starting positions, spread through the Holdout zone
-AS     Assault       BA     Bastion       AR     Archer
-I1/I2  Side ingress zones for any later reinforcement
-```
-
-The PCs begin inside the landing/Holdout zone. Deploy the initial OpFor in the marked Enemy Deployment Zone, between the landing zone and the AA battery. Keep the ingress zones empty at first; use one only if adding a round 2-3 reinforcement for a larger group.
+![[Session Zero Part 1B - Lancer Map Sketch.png]]
 
 ## What happened
 

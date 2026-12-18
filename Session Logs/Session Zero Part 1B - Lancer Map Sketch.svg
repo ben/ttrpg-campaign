@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Clear the Skies combat map sketch</title>
+  <desc id="desc">A schematic Lancer combat map. The anti-air battery and enemy deployment are in the northwest, the player characters start at the central landing zone, and their extraction zone is in the southeast. Reinforcement ingress zones are on the north and east edges.</desc>
+  <defs>
+    <pattern id="hex-grid" width="52" height="90" patternUnits="userSpaceOnUse">
+      <path d="M13 0H39L52 22.5 39 45H13L0 22.5ZM39 22.5H65L78 45 65 67.5H39L26 45ZM13 45H39L52 67.5 39 90H13L0 67.5Z" fill="none" stroke="#344149" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="900" fill="#11191D"/>
+  <text x="64" y="53" fill="#F2F1E9" font-family="Inter, Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="1.5">CLEAR THE SKIES</text>
+  <text x="66" y="82" fill="#AAB9BB" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="1.1">HOLD AT CENTER  →  DISABLE AA IN NW  →  EXTRACT IN SE  /  NOT TO SCALE</text>
+  <text x="1115" y="56" fill="#C9D6D5" font-family="Inter, Arial, sans-serif" font-size="14" text-anchor="middle">N</text>
+  <path d="M1115 67v29m-8-10 8-12 8 12" fill="none" stroke="#C9D6D5" stroke-width="2"/>
+
+  <rect x="55" y="112" width="1090" height="704" rx="8" fill="#1A252A" stroke="#65747A" stroke-width="2"/>
+  <rect x="57" y="114" width="1086" height="700" rx="7" fill="url(#hex-grid)"/>
+
+  <!-- Northwest enemy deployment area -->
+  <path d="M78 132H495L536 185 492 363 350 427 99 359Z" fill="#8A4F3A" fill-opacity=".16" stroke="#B87556" stroke-width="2" stroke-dasharray="9 7"/>
+  <text x="92" y="157" fill="#E6B49C" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1">ENEMY DEPLOYMENT ZONE</text>
+
+  <!-- Terrain / hard cover -->
+  <g fill="#46534E" stroke="#83918A" stroke-width="1.5">
+    <path d="M115 226 153 204 190 221 185 258 145 273 111 255Z"/>
+    <path d="M212 361 250 338 286 353 290 389 253 407 216 392Z"/>
+    <path d="M468 231 506 211 542 230 538 266 500 282 466 264Z"/>
+    <path d="M455 542 492 520 529 538 526 575 488 592 454 573Z"/>
+    <path d="M697 292 735 271 771 289 769 327 730 343 695 326Z"/>
+    <path d="M765 486 803 464 839 483 837 519 798 537 763 519Z"/>
+    <path d="M850 327 888 306 924 325 922 361 884 378 848 359Z"/>
+    <path d="M1008 481 1046 460 1082 478 1080 515 1042 532 1006 514Z"/>
+    <path d="M684 648 722 626 758 645 755 682 717 699 682 681Z"/>
+  </g>
+  <g fill="#6F7C74" font-family="Inter, Arial, sans-serif" font-size="10" letter-spacing=".7">
+    <text x="126" y="244">COVER</text>
+    <text x="704" y="311">COVER</text>
+    <text x="860" y="346">COVER</text>
+  </g>
+
+  <!-- Northwest AA installation -->
+  <path d="M252 177 330 154 403 184 421 247 387 307 310 321 251 281 232 224Z" fill="#A56837" fill-opacity=".25" stroke="#E1A44E" stroke-width="2.5"/>
+  <path d="M300 202 341 188 375 209 372 248 340 267 304 249Z" fill="#513F31" stroke="#F2BD62" stroke-width="2"/>
+  <circle cx="338" cy="228" r="10" fill="#F2BD62" stroke="#FFF0CF" stroke-width="2"/>
+  <path d="M338 218v-29m-8 9 8-9 8 9" stroke="#F2BD62" stroke-width="5" stroke-linecap="round"/>
+  <text x="337" y="291" fill="#FFF0CF" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing=".8">AA BATTERY</text>
+  <text x="337" y="310" fill="#E9C990" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">DISABLE BY END OF ROUND 4</text>
+
+  <!-- OpFor initial placements -->
+  <g font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <g transform="translate(205 300)"><circle r="24" fill="#783F38" stroke="#E58E78" stroke-width="2.5"/><text y="5" fill="#FFF4EF">AR</text></g>
+    <g transform="translate(423 334)"><circle r="24" fill="#783F38" stroke="#E58E78" stroke-width="2.5"/><text y="5" fill="#FFF4EF">BA</text></g>
+    <g transform="translate(493 273)"><circle r="24" fill="#783F38" stroke="#E58E78" stroke-width="2.5"/><text y="5" fill="#FFF4EF">AS</text></g>
+  </g>
+
+  <!-- Reinforcement ingress zones -->
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <path d="M650 115v53" stroke="#E58E78" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow-amber)"/>
+    <rect x="616" y="169" width="70" height="28" rx="4" fill="#422D2B" stroke="#E58E78" stroke-width="1.5"/>
+    <text x="651" y="188" fill="#FFE6DE" font-size="12" font-weight="700">I1</text>
+    <path d="M1141 433h-55" stroke="#E58E78" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#arrow-amber)"/>
+    <rect x="1016" y="418" width="70" height="28" rx="4" fill="#422D2B" stroke="#E58E78" stroke-width="1.5"/>
+    <text x="1051" y="437" fill="#FFE6DE" font-size="12" font-weight="700">I2</text>
+    <text x="650" y="211" fill="#D9A69A" font-size="10" letter-spacing=".6">INGRESS</text>
+    <text x="1051" y="460" fill="#D9A69A" font-size="10" letter-spacing=".6">INGRESS</text>
+  </g>
+
+  <!-- PC landing / Holdout zone -->
+  <path d="M482 367H755L796 405V550L757 585H484L449 550V406Z" fill="#286B68" fill-opacity=".3" stroke="#78D4D4" stroke-width="2.5" stroke-dasharray="10 6"/>
+  <text x="622" y="398" fill="#C9F0ED" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="1">LANDING / HOLDOUT ZONE</text>
+  <text x="622" y="419" fill="#93D9D5" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle" letter-spacing=".6">ALLIED DEPLOYMENT · ROUNDS 1–4</text>
+
+  <!-- Choppers and evacuees -->
+  <g transform="translate(622 464)" fill="none" stroke="#D7E8E3" stroke-width="2">
+    <path d="M-36 4h72l-8 18h-55Z" fill="#A6BAB2" fill-opacity=".22"/>
+    <path d="M-48 -2h97M-5 -2v-14m-25 0h50M-26 22l-13 9m47-9 13 9" stroke-linecap="round"/>
+    <path d="M-20 5v12m14-12v12m14-12v12" stroke="#78D4D4"/>
+  </g>
+  <text x="622" y="510" fill="#E6F3F0" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle" letter-spacing=".7">CHOPPERS + EVACUEES</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <g transform="translate(537 542)"><circle r="18" fill="#1E5554" stroke="#78D4D4" stroke-width="2"/><text y="4" fill="#E4FAF7">P1</text></g>
+    <g transform="translate(594 542)"><circle r="18" fill="#1E5554" stroke="#78D4D4" stroke-width="2"/><text y="4" fill="#E4FAF7">P2</text></g>
+    <g transform="translate(651 542)"><circle r="18" fill="#1E5554" stroke="#78D4D4" stroke-width="2"/><text y="4" fill="#E4FAF7">P3</text></g>
+    <g transform="translate(708 542)"><circle r="18" fill="#1E5554" stroke="#78D4D4" stroke-width="2"/><text y="4" fill="#E4FAF7">P4</text></g>
+  </g>
+
+  <!-- Southeast PC extraction zone -->
+  <path d="M844 576 1006 561 1115 623 1086 756 927 777 836 703Z" fill="#355F50" fill-opacity=".42" stroke="#A8D49D" stroke-width="2.5" stroke-dasharray="9 6"/>
+  <path d="M907 631h125v69H907Z" fill="#203D36" stroke="#A8D49D" stroke-width="2"/>
+  <path d="M929 670h82m-13-13 13 13-13 13" fill="none" stroke="#A8D49D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="969" y="614" fill="#E5F4DD" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing=".8">PC EVAC / EXTRACTION</text>
+  <text x="969" y="725" fill="#C3DDB9" font-family="Inter, Arial, sans-serif" font-size="11" text-anchor="middle">OPENS AFTER CHOPPERS LIFT · ROUNDS 5–6</text>
+
+  <!-- Footer legend -->
+  <text x="66" y="848" fill="#E2E9E5" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing=".7">LEGEND</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#C4D0CD">
+    <circle cx="151" cy="844" r="10" fill="#1E5554" stroke="#78D4D4" stroke-width="2"/><text x="168" y="848">PC start</text>
+    <circle cx="258" cy="844" r="10" fill="#783F38" stroke="#E58E78" stroke-width="2"/><text x="275" y="848">OpFor</text>
+    <path d="M356 844h28" stroke="#F2BD62" stroke-width="3"/><text x="392" y="848">AA objective</text>
+    <path d="M507 844h28" stroke="#78D4D4" stroke-width="3" stroke-dasharray="6 4"/><text x="543" y="848">zone boundary</text>
+    <path d="M714 835 726 829 738 835 738 849 726 855 714 849Z" fill="#46534E" stroke="#83918A"/><text x="747" y="848">hard cover</text>
+    <text x="1135" y="848" fill="#91A19F" font-size="11" text-anchor="end">Sketch for layout discussion; not a measured VTT map.</text>
+  </g>
+</svg>
